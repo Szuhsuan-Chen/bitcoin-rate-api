@@ -51,7 +51,7 @@ INSERT INTO Currencies (Code, ChineseName, CreatedAt, UpdatedAt) VALUES
 
 ```bash
 # 還原套件並執行
-dotnet run --project CathayBitcoinApi
+dotnet run --project BitcoinRateApi
 
 # 開啟 Swagger UI
 open http://localhost:5000
@@ -67,7 +67,7 @@ docker-compose up --build
 ### 執行單元測試
 
 ```bash
-dotnet test CathayBitcoinApi.Tests
+dotnet test BitcoinRateApi.Tests
 ```
 
 ## API 端點
@@ -85,7 +85,7 @@ dotnet test CathayBitcoinApi.Tests
 ## 專案結構
 
 ```
-CathayBitcoinApi/
+BitcoinRateApi/
 ├── Controllers/       # API 控制器
 ├── Data/              # DbContext
 ├── DTOs/              # 資料傳輸物件
@@ -95,7 +95,7 @@ CathayBitcoinApi/
 ├── Repositories/      # Repository Pattern（ICurrencyRepository）
 ├── Services/          # Service Layer（ICurrencyService、ICoindeskService）
 └── Program.cs
-CathayBitcoinApi.Tests/
+BitcoinRateApi.Tests/
 ├── CurrencyServiceTests.cs
 ├── CoindeskServiceTests.cs
 └── CurrencyControllerTests.cs
