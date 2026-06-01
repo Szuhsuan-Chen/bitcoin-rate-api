@@ -77,6 +77,6 @@ public class CurrencyController : ControllerBase
         if (!deleted)
             return NotFound(ApiResponse<object>.Fail($"Currency with id {id} not found."));
 
-        return Ok(ApiResponse<object>.Ok(null, "Currency deleted successfully."));
+        return Ok(ApiResponse<string>.Ok(string.Empty, "Currency deleted successfully."));
     }
 }
